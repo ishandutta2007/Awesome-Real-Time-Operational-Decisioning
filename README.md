@@ -49,9 +49,9 @@ The **Real-Time Operational Decisioning** market (encompassing Business Rule Eng
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending)*
+*Sorted by GitHub_Stars (descending)*
 
-| Project | Stars | Language | License | Description |
+| Project | GitHub_Stars | Language | License | Description |
 |---------|-------|----------|---------|-------------|
 | **[Apache Flink](https://github.com/apache/flink)** | [![GitHub Repo stars](https://img.shields.io/github/stars/apache/flink?style=social)](https://github.com/apache/flink/stargazers) | Java, Scala | Apache 2.0 | Unified streaming and batch processing engine; includes **FlinkCEP** library for Complex Event Processing (pattern detection, temporal constraints) in streaming data. 26,524 ⭐ |
 | **[Flowable](https://github.com/flowable/flowable-engine)** | [![GitHub Repo stars](https://img.shields.io/github/stars/flowable/flowable-engine?style=social)](https://github.com/flowable/flowable-engine/stargazers) | Java | Apache 2.0 | BPMN/DMN engine with native BPMN 2.0, CMMN 1.1, and DMN 1.2 support; balanced Java enterprise option for process orchestration with decision automation. 9,713 ⭐ |
@@ -63,7 +63,7 @@ The **Real-Time Operational Decisioning** market (encompassing Business Rule Eng
 
 ### Additional Strong Open-Source Options
 
-| Project | Stars | Language | License | Description |
+| Project | GitHub_Stars | Language | License | Description |
 |---------|-------|----------|---------|-------------|
 | **[SparkRules](https://pypi.org/project/sparkrules/)** | [![GitHub Repo stars](https://img.shields.io/github/stars/sparkrules/sparkrules?style=social)](https://github.com/sparkrules/sparkrules/stargazers) | Python | Apache 2.0 | Python business rule engine with **Drools-style DRL syntax**, explainable decisions, and regulatory-grade audit trails. Includes decision tables, adverse-action notice generation (ECOA/FCRA, GDPR Article 22), and PySpark integration for distributed rule evaluation. No JVM required. |
 | **[CIB seven](https://github.com/cibseven/cib-seven)** | [![GitHub Repo stars](https://img.shields.io/github/stars/cibseven/cib-seven?style=social)](https://github.com/cibseven/cib-seven/stargazers) | Java | Apache 2.0 | Independent open-source fork of Camunda 7 with regular security and dependency updates. |
