@@ -100,6 +100,19 @@ Star the repo ⭐ if you find it useful!
 
 ---
 
+## ❤️ Support
+
+If you find this curated list helpful, please consider supporting it:
+
+- ⭐ **Star** this repository to show your appreciation
+- 🍴 **Fork** it to create your own curated lists
+- 🔗 **Share** it with colleagues and peers in the decisioning space
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — every contribution helps maintain and expand this resource
+
+Thank you for being part of the real-time operational decisioning community! 🙏
+
+---
+
 <p align="center">
   <strong>Made for enterprise architects, rules developers, and platform engineers evaluating real-time decisioning infrastructure.</strong>
 </p>
